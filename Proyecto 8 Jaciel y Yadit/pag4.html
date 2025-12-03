@@ -1,0 +1,79 @@
+<html>
+    <title>Formulario</title>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="estilosbarra.css">
+     <header>
+         <div class="navbar">
+        <h1>Campaña encontra del bullying hacia los discapacitados </h1>
+        <div>
+        <a href="index.html".html>Inicio</a>  
+        <a href="pag1.html">Problematica</a>
+        <a href="pag2.html">Datos</a>
+        <a href="pag3.html">Acciones para mejorar</a>
+        <a href="pag4.html">Contacto</a>
+        </div>
+        </div>
+        <br>
+    </header>
+</head>
+<body bgcolor="#B6F5FC">
+<center>
+    <p class="borde-texto">
+    <h1>ENCUESTA</h1>
+    </p>
+    
+<form id="formulario">
+    <label for="nombre" class="pixelado">Nombre:</label><br>
+    <input type="text" class="boton" id="nombre"><br>
+
+    <label for="fecha" class="pixelado">Fecha de nacimiento</label><br>
+    <input type="date" class="boton" id="fecha"><br>
+
+    <label for="sexo" class="pixelado">Sexo</label><br>
+    <select class="boton" id="sexo">
+        <option value="">Seleccione...</option>
+        <option value="Femenino">Femenino</option>
+        <option value="Masculino">Masculino</option>
+        <option value="Otro">Otro</option>
+    </select><br>
+
+    <label for="lugar" class="pixelado">Lugar de nacimiento</label><br>
+    <input type="text" class="boton" id="lugar"><br>
+
+    <label for="p1" class="pixelado">Telefono</label><br>
+    <input type="number" class="boton" id="p1"><br>
+
+    <label for="p2" class="pixelado">Correo</label><br>
+    <input type="text" class="boton" id="p2"><br>
+
+    <label for="p3" class="pixelado">Comentario</label><br>
+    <input type="text" class="boton" id="p3"><br>
+    <a href="" class="btn">Enviar</a>
+
+<br>
+
+
+        <footer>
+        <span id="contador"></span>
+        </footer>
+        
+        <script>
+        
+        let visitas = localStorage.getItem("contadorVisitas");
+        if (!visitas) {
+        visitas = 1;
+        } else {
+        visitas = parseInt(visitas) + 1;
+        }
+        localStorage.setItem("contadorVisitas", visitas);
+        
+        document.getElementById("contador").textContent =
+        "Número de visitas a esta página: " + visitas;
+        </script>
+        
+</center>
+</form>
+</body>
+</html>

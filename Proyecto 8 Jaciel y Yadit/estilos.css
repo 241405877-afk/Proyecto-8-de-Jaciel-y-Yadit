@@ -1,0 +1,74 @@
+.body {
+    margin: 0; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; background-color: #cddff4; color: #333;
+ } 
+
+.navbar { 
+        background-color: hsl(0, 89%, 47%); padding: 0.5em 0; } 
+        
+.navbar ul {
+    list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; }  
+
+.navbar li { 
+   margin: 0 15px; } 
+
+.navbar a {
+    text-decoration: none; color: white; font-weight: bold; padding: 10px 15px; transition: background-color 0.3s ease; border-radius: 5px; }     
+   
+.navbar a:hover {
+    background-color: #00e3f3; color: #000; }
+
+
+.galeria img {
+  width: 220px;
+  height: auto;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+
+
+table {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(4, 76, 158, 0.658);
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #020000;
+  padding: 12px;
+  text-align: left;
+  color: #32606d;
+  font-weight: bold;
+}
+
+th {
+  background: #5b9cc2;
+}    
+h1, h2 {
+    margin-top: 20px;
+    color: #333;
+    }
+    
+    .botones {
+    margin: 20px;
+    }
+    
+    .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 10px;
+    background-color: #0077cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+    }
+    .btn:hover {
+    background-color: #005fa3;
+    }

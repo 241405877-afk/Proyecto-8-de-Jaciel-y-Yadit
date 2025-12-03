@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bullying hacia los discapacitados</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <body>
+        
+        <div class="navbar">
+        <h1> Campaña encontra del bullying hacia los discapacitados</h1>
+        <div>
+        <a href="index.html".html>Inicio</a>  
+        <a href="pag1.html">Problematica</a>
+        <a href="pag2.html">Datos</a>
+        <a href="pag3.html">Acciones para mejorar</a>
+        <a href="pag4.html">Contacto</a>
+        </div>
+        </div>
+        
+        <center>
+            
+        <h1>ACCIONES QUE PERMITAN PREVENEIR EL PROBLEMA</h1>
+        <br>
+
+<table border="10px">
+    <tr>
+        <th>Acción</th>
+        <th>Descripción</th>
+    </tr>
+    <tr>
+        <td>1.Fomenta la empatía y el respeto:</td>
+        <td> duca a los niños en casa para que se pongan en el lugar de los demás y comprendan el valor de cada persona<br>
+         Un lenguaje inclusivo y respetuoso es fundamental para prevenir la discriminación desde la infancia.   </td>
+    </tr>
+    <tr>
+        <td>2.Implementa programas de inclusión en las escuelas: </td>
+        <td>  Las escuelas deben crear un ambiente seguro y acogedor para todos<br>
+             mplementando programas educativos que promuevan la aceptación y el respeto</td>
+    </tr>
+    <tr>
+        <td>3.Mantén una comunicación abierta y de confianza</td>
+        <td>  Anima a tus hijos a hablar contigo sobre sus experiencias en la escuela<br>
+             asegurándoles que los escucharás y apoyarás sin juzgarlos.</td>
+    </tr>
+    <tr>
+        <td>4.Capacita a los testigos para actuar</td>
+        <td>quedarse callados es malo <br>
+             los convierte en tapaderas</td>
+    </tr>
+    <tr>
+        <td>5. Promueve la visibilidad y normalización de la diversidad</td>
+        <td> Visibiliza los tipos de discriminación que a menudo pasan desapercibidos<br>
+             Fomentar la participación activa e interacción natural de las personas con discapacidad crea conciencia</td>
+    </tr>
+</table>
+    
+
+        <footer>
+        <span id="contador"></span>
+        </footer>
+        
+        <script>
+        
+        let visitas = localStorage.getItem("contadorVisitas");
+        if (!visitas) {
+        visitas = 1;
+        } else {
+        visitas = parseInt(visitas) + 1;
+        }
+        localStorage.setItem("contadorVisitas", visitas);
+        
+        document.getElementById("contador").textContent =
+        "Número de visitas a esta página: " + visitas;
+        </script>
+        
+        </body>
+</body>
+</html>
+</body>
+</html>

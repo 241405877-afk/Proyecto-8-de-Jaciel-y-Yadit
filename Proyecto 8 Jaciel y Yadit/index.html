@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bullying hacia los discapacitados</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <body>
+        
+        <div class="navbar">
+        <h1>Campaña encontra del bullying hacia los discapacitados </h1>
+        <div>
+        <a href="index.html".html>Inicio</a>  
+        <a href="pag1.html">Problematica</a>
+        <a href="pag2.html">Datos</a>
+        <a href="pag3.html">Acciones para mejorar</a>
+        <a href="pag4.html">Contacto</a>
+        </div>
+        </div>
+        <br>
+        <center>
+        
+     <div class="galeria">
+        <img src="1.jpg" width="15000" height="15000">
+     
+    </div>
+        
+     <br><br>
+    <div style="text-align: center;">
+    <video width="600" controls>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/fjbalJN8yow?si=-7A2qsMtyW-4K4Zc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </video>
+    </div>
+        
+        <footer>
+        <span id="contador"></span>
+        </footer>
+        
+        <script>
+        
+        let visitas = localStorage.getItem("contadorVisitas");
+        if (!visitas) {
+        visitas = 1;
+        } else {
+        visitas = parseInt(visitas) + 1;
+        }
+        localStorage.setItem("contadorVisitas", visitas);
+        
+        document.getElementById("contador").textContent =
+        "Número de visitas a esta página: " + visitas;
+        </script>
+        
+        </body>
+</body>
+</html>
+</body>
+</html>
